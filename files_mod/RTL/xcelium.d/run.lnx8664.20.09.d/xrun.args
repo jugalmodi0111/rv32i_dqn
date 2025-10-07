@@ -1,0 +1,26 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+ALU_decoder.v
+ALU_Mux.v
+ALU.v
+Control_Unit.v
+Core_Datapath.v
+Data_Memory.v
+Extend.v
+Instruction_Memory.v
+Main_Decoder.v
+PC_Mux.v
+PC_Plus_4.v
+PC_Target.v
+PC.v
+Register_File.v
+Result_Mux.v
+Single_Cycle_Core.v
+Single_Cycle_Top.v
+testbench.sv
++access+rw
++nccoverage+all
+-sv
+-covoverwrite

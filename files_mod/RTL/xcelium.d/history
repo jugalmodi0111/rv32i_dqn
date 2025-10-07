@@ -1,0 +1,10 @@
+//
+// File created by:  xrun
+// Do not modify this file
+
+s1::(04Sep2025:12:59:14):( xrun ALU_decoder.v ALU_Mux.v ALU.v Control_Unit.v Core_Datapath.v Data_Memory.v Extend.v Instruction_Memory.v Main_Decoder.v PC_Mux.v PC_Plus_4.v PC_Target.v PC.v Register_File.v Result_Mux.v Single_Cycle_Core.v Single_Cycle_Top.v testbench.sv +access+rw +nccoverage+all -sv -covoverwrite )
+s2::(04Sep2025:13:04:14):( xrun ALU_decoder.v ALU_Mux.v ALU.v Control_Unit.v Core_Datapath.v Data_Memory.v Extend.v Instruction_Memory.v Main_Decoder.v PC_Mux.v PC_Plus_4.v PC_Target.v PC.v Register_File.v Result_Mux.v Single_Cycle_Core.v Single_Cycle_Top.v testbench.sv +access+rw +nccoverage+all -sv -covoverwrite )
+s3::(04Sep2025:13:05:34):( xrun ALU_decoder.v ALU_Mux.v ALU.v Control_Unit.v Core_Datapath.v Data_Memory.v Extend.v Instruction_Memory.v Main_Decoder.v PC_Mux.v PC_Plus_4.v PC_Target.v PC.v Register_File.v Result_Mux.v Single_Cycle_Core.v Single_Cycle_Top.v testbench.sv +access+rw +nccoverage+all -sv -covoverwrite )
+s4::(04Sep2025:13:08:42):( xrun ALU_decoder.v ALU_Mux.v ALU.v Control_Unit.v Core_Datapath.v Data_Memory.v Extend.v Instruction_Memory.v Main_Decoder.v PC_Mux.v PC_Plus_4.v PC_Target.v PC.v Register_File.v Result_Mux.v Single_Cycle_Core.v Single_Cycle_Top.v testbench.sv +access+rw +nccoverage+all -sv -covoverwrite )
+s5::(04Sep2025:13:10:16):( xrun ALU_decoder.v ALU_Mux.v ALU.v Control_Unit.v Core_Datapath.v Data_Memory.v Extend.v Instruction_Memory.v Main_Decoder.v PC_Mux.v PC_Plus_4.v PC_Target.v PC.v Register_File.v Result_Mux.v Single_Cycle_Core.v Single_Cycle_Top.v testbench.sv +access+rw +nccoverage+all -sv -covoverwrite )
+s6::(10Sep2025:10:17:35):( xrun ALU_decoder.v ALU_Mux.v ALU.v Control_Unit.v Core_Datapath.v Data_Memory.v Extend.v Instruction_Memory.v Main_Decoder.v PC_Mux.v PC_Plus_4.v PC_Target.v PC.v Register_File.v Result_Mux.v Single_Cycle_Core.v Single_Cycle_Top.v testbench.sv +access+rw +nccoverage+all -sv -covoverwrite )

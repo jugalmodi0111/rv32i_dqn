@@ -1,0 +1,35 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-XLMODE
+./xcelium.d/run.lnx8664.20.09.d
+-RUNMODE
+ALU_decoder.v
+ALU_Mux.v
+ALU.v
+Control_Unit.v
+Core_Datapath.v
+Data_Memory.v
+Extend.v
+Instruction_Memory.v
+Main_Decoder.v
+PC_Mux.v
+PC_Plus_4.v
+PC_Target.v
+PC.v
+Register_File.v
+Result_Mux.v
+Single_Cycle_Core.v
+Single_Cycle_Top.v
+testbench.sv
+-sv
+-CDSLIB
+./xcelium.d/run.lnx8664.20.09.d/cdsrun.lib
+-HDLVAR
+./xcelium.d/run.lnx8664.20.09.d/hdlrun.var
+-MESSAGES
+-UPDATE
+-XLLIBSTORE
+./xcelium.d/run.lnx8664.20.09.d/xllibs
+-ALLOWUNBOUND

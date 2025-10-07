@@ -1,0 +1,22 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+/home/cadlab/Documents/CAPSTONE_N18/files_mod/RTL/ALU_decoder.v
+/home/cadlab/Documents/CAPSTONE_N18/files_mod/RTL/ALU_Mux.v
+/home/cadlab/Documents/CAPSTONE_N18/files_mod/RTL/ALU.v
+/home/cadlab/Documents/CAPSTONE_N18/files_mod/RTL/Control_Unit.v
+/home/cadlab/Documents/CAPSTONE_N18/files_mod/RTL/Core_Datapath.v
+/home/cadlab/Documents/CAPSTONE_N18/files_mod/RTL/Data_Memory.v
+/home/cadlab/Documents/CAPSTONE_N18/files_mod/RTL/Extend.v
+/home/cadlab/Documents/CAPSTONE_N18/files_mod/RTL/Instruction_Memory.v
+/home/cadlab/Documents/CAPSTONE_N18/files_mod/RTL/Main_Decoder.v
+/home/cadlab/Documents/CAPSTONE_N18/files_mod/RTL/PC_Mux.v
+/home/cadlab/Documents/CAPSTONE_N18/files_mod/RTL/PC_Plus_4.v
+/home/cadlab/Documents/CAPSTONE_N18/files_mod/RTL/PC_Target.v
+/home/cadlab/Documents/CAPSTONE_N18/files_mod/RTL/PC.v
+/home/cadlab/Documents/CAPSTONE_N18/files_mod/RTL/Register_File.v
+/home/cadlab/Documents/CAPSTONE_N18/files_mod/RTL/Result_Mux.v
+/home/cadlab/Documents/CAPSTONE_N18/files_mod/RTL/Single_Cycle_Core.v
+/home/cadlab/Documents/CAPSTONE_N18/files_mod/RTL/Single_Cycle_Top.v
+/home/cadlab/Documents/CAPSTONE_N18/files_mod/RTL/testbench.sv

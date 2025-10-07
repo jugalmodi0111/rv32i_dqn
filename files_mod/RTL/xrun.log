@@ -1,0 +1,741 @@
+xrun(64): 20.09-s012: (c) Copyright 1995-2021 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	20.09-s012: Started on Sep 10, 2025 at 10:17:35 IST
+xrun
+	ALU_decoder.v
+	ALU_Mux.v
+	ALU.v
+	Control_Unit.v
+	Core_Datapath.v
+	Data_Memory.v
+	Extend.v
+	Instruction_Memory.v
+	Main_Decoder.v
+	PC_Mux.v
+	PC_Plus_4.v
+	PC_Target.v
+	PC.v
+	Register_File.v
+	Result_Mux.v
+	Single_Cycle_Core.v
+	Single_Cycle_Top.v
+	testbench.sv
+	+access+rw
+	+nccoverage+all
+	-sv
+	-covoverwrite
+xrun: *W,OPDEPRREN: Command Line Option (+nccoverage+all) is deprecated. Use (+xmcoverage+all) instead.
+DEFINE mohan2023 /home/vlsilab/mohan2023
+|
+xrun: *W,DLCPTH (/home/cadlab/cds.lib,4): cds.lib Invalid path '/home/vlsilab/mohan2023' (cds.lib command ignored).
+DEFINE mohan2023 /home/vlsilab/mohan2023
+|
+xrun: *W,DLCPTH (/home/cadlab/cds.lib,4): cds.lib Invalid path '/home/vlsilab/mohan2023' (cds.lib command ignored).
+DEFINE mohan2023 /home/vlsilab/mohan2023
+|
+xrun: *W,DLCPTH (/home/cadlab/cds.lib,4): cds.lib Invalid path '/home/vlsilab/mohan2023' (cds.lib command ignored).
+DEFINE mohan2023 /home/vlsilab/mohan2023
+|
+xrun: *W,DLCPTH (/home/cadlab/cds.lib,4): cds.lib Invalid path '/home/vlsilab/mohan2023' (cds.lib command ignored).
+DEFINE mohan2023 /home/vlsilab/mohan2023
+|
+xmvlog: *W,DLCPTH (/home/cadlab/cds.lib,4): cds.lib Invalid path '/home/vlsilab/mohan2023' (cds.lib command ignored).
+file: ALU_decoder.v
+	module worklib.ALU_Decoder:v
+		errors: 0, warnings: 0
+file: ALU_Mux.v
+	module worklib.ALU_Mux:v
+		errors: 0, warnings: 0
+file: ALU.v
+	module worklib.ALU:v
+		errors: 0, warnings: 0
+file: Control_Unit.v
+	module worklib.Control_Unit:v
+		errors: 0, warnings: 0
+file: Core_Datapath.v
+	module worklib.Core_Datapath:v
+		errors: 0, warnings: 0
+file: Data_Memory.v
+	module worklib.Data_Memory:v
+		errors: 0, warnings: 0
+file: Extend.v
+	module worklib.Extend:v
+		errors: 0, warnings: 0
+file: Instruction_Memory.v
+	module worklib.Instruction_Memory:v
+		errors: 0, warnings: 0
+file: Main_Decoder.v
+	module worklib.Main_Decoder:v
+		errors: 0, warnings: 0
+file: PC_Mux.v
+	module worklib.PC_Mux:v
+		errors: 0, warnings: 0
+file: PC_Plus_4.v
+	module worklib.PC_Plus_4:v
+		errors: 0, warnings: 0
+file: PC_Target.v
+	module worklib.PC_Target:v
+		errors: 0, warnings: 0
+file: PC.v
+	module worklib.PC:v
+		errors: 0, warnings: 0
+file: Register_File.v
+	module worklib.Register_File:v
+		errors: 0, warnings: 0
+file: Result_Mux.v
+	module worklib.Result_Mux:v
+		errors: 0, warnings: 0
+file: Single_Cycle_Core.v
+	module worklib.Single_Cycle_Core:v
+		errors: 0, warnings: 0
+file: Single_Cycle_Top.v
+	module worklib.Single_Cycle_Top:v
+		errors: 0, warnings: 0
+file: testbench.sv
+	module worklib.testbench:sv
+		errors: 0, warnings: 0
+	Total errors/warnings found outside modules and primitives:
+		errors: 0, warnings: 1
+DEFINE mohan2023 /home/vlsilab/mohan2023
+|
+xrun: *W,DLCPTH (/home/cadlab/cds.lib,4): cds.lib Invalid path '/home/vlsilab/mohan2023' (cds.lib command ignored).
+DEFINE mohan2023 /home/vlsilab/mohan2023
+|
+xrun: *W,DLCPTH (/home/cadlab/cds.lib,4): cds.lib Invalid path '/home/vlsilab/mohan2023' (cds.lib command ignored).
+DEFINE mohan2023 /home/vlsilab/mohan2023
+|
+xmelab: *W,DLCPTH (/home/cadlab/cds.lib,4): cds.lib Invalid path '/home/vlsilab/mohan2023' (cds.lib command ignored).
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		$unit_0x709d7c95
+		testbench
+xmelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+
+	Extracting FSMs for coverage:
+		worklib.Main_Decoder
+		worklib.ALU_Decoder
+		worklib.Control_Unit
+		worklib.PC
+		worklib.PC_Plus_4
+		worklib.PC_Target
+		worklib.PC_Mux
+		worklib.Register_File
+		worklib.Extend
+		worklib.ALU_Mux
+		worklib.ALU
+		worklib.Result_Mux
+		worklib.Core_Datapath
+		worklib.Single_Cycle_Core
+		worklib.Instruction_Memory
+		worklib.Data_Memory
+		worklib.Single_Cycle_Top
+		worklib.testbench
+	Total FSMs extracted = 0
+			      .ResultSrc(ResultSrc),
+			                         |
+xmelab: *W,CUVMPW (./Core_Datapath.v,102|28): port sizes differ in port connection(2/32) for the instance(testbench.uut.core_top.Datapath) .
+	Building instance overlay tables: ..................
+        $readmemh("instructions.txt", I_MEM_BLOCK);
+                                                |
+xmelab: *W,MEMODR (./Instruction_Memory.v,48|48): $readmem default memory order incompatible with IEEE1364.
+.. Done
+	Enabling instrumentation for coverage types: block expression FSM toggle functional
+xmelab: *W,COVDCL: By default expression coverage is scored only for Verilog logical operators (|| and &&) and VHDL logical operators (OR, AND, NOR, and NAND), and is scored only in condition expressions. To score coverage for other operators and for expressions in other statements, use the "set_expr_coverable_operators" and "set_expr_coverable_statements" coverage configuration file commands with suitable options at elaboration.
+	Generating native compiled code:
+DEFINE mohan2023 /home/vlsilab/mohan2023
+|
+xmvlog_cg: *W,DLCPTH (/home/cadlab/cds.lib,4): cds.lib Invalid path '/home/vlsilab/mohan2023' (cds.lib command ignored).
+		worklib.Data_Memory:v <0x77889905>
+			streams:   4, words:  1788
+		worklib.Instruction_Memory:v <0x30c3bc4d>
+			streams:   2, words:  1465
+		worklib.Result_Mux:v <0x56487d7e>
+			streams:   2, words:   656
+		worklib.ALU:v <0x395593a5>
+			streams:   7, words:  4447
+		worklib.ALU_Mux:v <0x57a66cbe>
+			streams:   1, words:   234
+		worklib.Extend:v <0x4f5c4268>
+			streams:   1, words:  2796
+		worklib.Register_File:v <0x0b2e8c07>
+			streams:   4, words:  1879
+		worklib.PC_Mux:v <0x050b1de4>
+			streams:   1, words:   234
+		worklib.PC_Target:v <0x08c0f5e7>
+			streams:   1, words:   176
+		worklib.PC_Plus_4:v <0x32ea1313>
+			streams:   1, words:   161
+		worklib.PC:v <0x6b6fb665>
+			streams:   2, words:   717
+		worklib.ALU_Decoder:v <0x1dd0a214>
+			streams:   1, words:  5991
+		worklib.Main_Decoder:v <0x23878d73>
+			streams:   2, words:  5312
+		worklib.Control_Unit:v <0x44194fc3>
+			streams:   0, words:     0
+		worklib.testbench:sv <0x43ae0f42>
+			streams:  31, words: 35810
+		worklib.\$unit_0x709d7c95 :compilation_unit <0x759f437c>
+			streams:   0, words:     0
+   reg [31:0] 				REG_MEM_BLOCK[31:0];
+              				            |
+xmelab: *W,COVMDD (./Register_File.v,30|30): Toggle coverage for bit, logic, reg, wire, enum and struct multi-dimensional static arrays and vectors is not supported by default. To enable toggle coverage for enum multi-dimensional static arrays specify 'set_toggle_scoring -sv_enum enable_mda' and for other multi-dimensional static arrays, specify 'set_toggle_scoring -sv_mda [<max_bit_base2_exponent>] [-sv_mda_of_struct]' ccf command in the coverage configuration file.
+	Building instance specific data structures.
+xmelab: *W,CGPIDF: Covergroup "per_instance" option , by default, is set as 0.
+xmelab: *N,COVCGN: Coverage configuration file command "set_covergroup -new_instance_reporting" can be specified to improve the scoping and naming of covergroup instances. It may be noted that subsequent merging of a coverage database saved with this command and a coverage database saved without this command is not allowed.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                     Instances  Unique
+		Modules:                    18      18
+		Registers:                  16      16
+		Scalar wires:               43       -
+		Expanded wires:             34       2
+		Vectored wires:             16       -
+		Always blocks:               7       7
+		Initial blocks:              4       4
+		Cont. assignments:          15      21
+		Pseudo assignments:          2       2
+		Covergroup Instances:        0       6
+		Compilation units:           1       1
+		SV Class declarations:       1       1
+		SV Class specializations:    1       1
+		Simulation timescale:      1ps
+	Writing initial simulation snapshot: worklib.testbench:sv
+DEFINE mohan2023 /home/vlsilab/mohan2023
+|
+xmsim: *W,DLCPTH (/home/cadlab/cds.lib,4): cds.lib Invalid path '/home/vlsilab/mohan2023' (cds.lib command ignored).
+Loading snapshot worklib.testbench:sv .................... Done
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+xcelium> source /home/install/XCELIUM2009/tools/xcelium/files/xmsimrc
+xcelium> run
+[IMEM] Loading instructions.txt
+Time=220000, PC=00000050, Instr=822fa7a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=225000, PC=00000054, Instr=093da5a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=235000, PC=00000058, Instr=34048b23, WriteData=00000000, DataAddr=xxxxxxxx, MemWrite=1
+Time=245000, PC=0000005c, Instr=00934263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=255000, PC=00000060, Instr=009ec263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=265000, PC=00000064, Instr=01f48263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=275000, PC=00000068, Instr=01a59263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=285000, PC=0000006c, Instr=61db0e23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=295000, PC=00000070, Instr=008bd263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=305000, PC=00000074, Instr=018e6263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=315000, PC=00000078, Instr=03abada3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=325000, PC=0000007c, Instr=98681123, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=335000, PC=00000080, Instr=f51310a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=345000, PC=00000084, Instr=371084a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=355000, PC=00000088, Instr=001f6263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=365000, PC=0000008c, Instr=0178d263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=375000, PC=00000090, Instr=001a0263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=385000, PC=00000094, Instr=d8eb9c23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=395000, PC=00000098, Instr=356a8e23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=405000, PC=0000009c, Instr=00f61323, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=415000, PC=000000a0, Instr=011b5263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=425000, PC=000000a4, Instr=019ed263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=435000, PC=000000a8, Instr=018e7263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=445000, PC=000000ac, Instr=b2311923, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=455000, PC=000000b0, Instr=009c7263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=465000, PC=000000b4, Instr=c10f9223, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=475000, PC=000000b8, Instr=01d97263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=485000, PC=000000bc, Instr=01e8c263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=495000, PC=000000c0, Instr=00690263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=505000, PC=000000c4, Instr=00696263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=515000, PC=000000c8, Instr=4d691823, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=525000, PC=000000cc, Instr=00190263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=535000, PC=000000d0, Instr=01966263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=545000, PC=000000d4, Instr=45d89ba3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=555000, PC=000000d8, Instr=0d0f0423, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=565000, PC=000000dc, Instr=ce5ea223, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=575000, PC=000000e0, Instr=cbd425a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=585000, PC=000000e4, Instr=01208263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=595000, PC=000000e8, Instr=0096d263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=605000, PC=000000ec, Instr=0093d263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=615000, PC=000000f0, Instr=001d4263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=625000, PC=000000f4, Instr=004ec263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=635000, PC=000000f8, Instr=c3c408a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=645000, PC=000000fc, Instr=00827263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=655000, PC=00000100, Instr=01658263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=665000, PC=00000104, Instr=ae3c17a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=675000, PC=00000108, Instr=62380123, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=685000, PC=0000010c, Instr=37951223, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=695000, PC=00000110, Instr=01226263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=705000, PC=00000114, Instr=00add263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=715000, PC=00000118, Instr=014f7263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=725000, PC=0000011c, Instr=24479ca3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=735000, PC=00000120, Instr=00291263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=745000, PC=00000124, Instr=00755263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=755000, PC=00000128, Instr=00ff1263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=765000, PC=0000012c, Instr=78ff81a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=775000, PC=00000130, Instr=01e1d263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=785000, PC=00000134, Instr=a21c2923, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=795000, PC=00000138, Instr=bbf226a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=805000, PC=0000013c, Instr=008ec263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=815000, PC=00000140, Instr=01b47263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=825000, PC=00000144, Instr=0075f263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=835000, PC=00000148, Instr=013c9aa3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=845000, PC=0000014c, Instr=00f6c263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=855000, PC=00000150, Instr=4428a5a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=865000, PC=00000154, Instr=2b7ba6a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=875000, PC=00000158, Instr=00700263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=885000, PC=0000015c, Instr=32c09e23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=895000, PC=00000160, Instr=8aed2123, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=905000, PC=00000164, Instr=00b30263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=915000, PC=00000168, Instr=4a990023, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=925000, PC=0000016c, Instr=01250263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=935000, PC=00000170, Instr=281b94a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=945000, PC=00000174, Instr=00d55263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=955000, PC=00000178, Instr=00165263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=965000, PC=0000017c, Instr=00029263, WriteData=00000000, DataAddr=xxxxxxxx, MemWrite=0
+Time=975000, PC=00000180, Instr=5592ad23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=985000, PC=00000184, Instr=0011f263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=995000, PC=00000188, Instr=01df4263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1005000, PC=0000018c, Instr=01c54263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1015000, PC=00000190, Instr=01b30263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1025000, PC=00000194, Instr=01100263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1035000, PC=00000198, Instr=01989263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1045000, PC=0000019c, Instr=00b7d263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1055000, PC=000001a0, Instr=01740263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1065000, PC=000001a4, Instr=01d94263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1075000, PC=000001a8, Instr=004f1263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1085000, PC=000001ac, Instr=45999e23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1095000, PC=000001b0, Instr=01a55263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1105000, PC=000001b4, Instr=f61c10a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1115000, PC=000001b8, Instr=01b8d263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1125000, PC=000001bc, Instr=995d9da3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1135000, PC=000001c0, Instr=01299263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1145000, PC=000001c4, Instr=0108e263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1155000, PC=000001c8, Instr=00ee5263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1165000, PC=000001cc, Instr=5b582723, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1175000, PC=000001d0, Instr=973b85a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1185000, PC=000001d4, Instr=01ed8263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1195000, PC=000001d8, Instr=0118f263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1205000, PC=000001dc, Instr=01e9c263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1215000, PC=000001e0, Instr=00fff263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1225000, PC=000001e4, Instr=00411263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1235000, PC=000001e8, Instr=2cb513a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1245000, PC=000001ec, Instr=01ef5263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1255000, PC=000001f0, Instr=01b70263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1265000, PC=000001f4, Instr=0176f263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1275000, PC=000001f8, Instr=3b720ea3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1285000, PC=000001fc, Instr=ecfd9da3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1295000, PC=00000200, Instr=01236263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1305000, PC=00000204, Instr=be879f23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1315000, PC=00000208, Instr=ab17aa23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1325000, PC=0000020c, Instr=01a66263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1335000, PC=00000210, Instr=062a00a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1345000, PC=00000214, Instr=c61017a3, WriteData=xxxxxxxx, DataAddr=fffffc6f, MemWrite=1
+Time=1355000, PC=00000218, Instr=01c3d263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1365000, PC=0000021c, Instr=007c1263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1375000, PC=00000220, Instr=00524263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1385000, PC=00000224, Instr=4a961da3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1395000, PC=00000228, Instr=01dd0263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1405000, PC=0000022c, Instr=a6a49023, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1415000, PC=00000230, Instr=0023d263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1425000, PC=00000234, Instr=f6ba1023, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1435000, PC=00000238, Instr=00bd8263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1445000, PC=0000023c, Instr=007f5263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1455000, PC=00000240, Instr=b3bb0da3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1465000, PC=00000244, Instr=00665263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1475000, PC=00000248, Instr=74e72823, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1485000, PC=0000024c, Instr=e81c92a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1495000, PC=00000250, Instr=01510263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1505000, PC=00000254, Instr=e3aa9923, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1515000, PC=00000258, Instr=824c2ba3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1525000, PC=0000025c, Instr=01f45263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1535000, PC=00000260, Instr=cdf59aa3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1545000, PC=00000264, Instr=00145263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1555000, PC=00000268, Instr=bec4a223, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1565000, PC=0000026c, Instr=ae6494a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1575000, PC=00000270, Instr=005b1263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1585000, PC=00000274, Instr=01861263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1595000, PC=00000278, Instr=00124263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1605000, PC=0000027c, Instr=01c44263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1615000, PC=00000280, Instr=00484263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1625000, PC=00000284, Instr=01605263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1635000, PC=00000288, Instr=e7a019a3, WriteData=xxxxxxxx, DataAddr=fffffe73, MemWrite=1
+Time=1645000, PC=0000028c, Instr=013f7263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1655000, PC=00000290, Instr=01f1d263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1665000, PC=00000294, Instr=3ce41423, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1675000, PC=00000298, Instr=9e7d14a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1685000, PC=0000029c, Instr=71810023, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1695000, PC=000002a0, Instr=9f9a9fa3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1705000, PC=000002a4, Instr=13990523, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1715000, PC=000002a8, Instr=00698263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1725000, PC=000002ac, Instr=b78405a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1735000, PC=000002b0, Instr=01fa8263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1745000, PC=000002b4, Instr=009fe263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1755000, PC=000002b8, Instr=541999a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1765000, PC=000002bc, Instr=0119c263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1775000, PC=000002c0, Instr=01839263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1785000, PC=000002c4, Instr=017ae263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1795000, PC=000002c8, Instr=00255263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1805000, PC=000002cc, Instr=00fe6263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1815000, PC=000002d0, Instr=20e61623, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1825000, PC=000002d4, Instr=40662823, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1835000, PC=000002d8, Instr=00067263, WriteData=00000000, DataAddr=xxxxxxxx, MemWrite=0
+Time=1845000, PC=000002dc, Instr=c4ba18a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1855000, PC=000002e0, Instr=00796263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1865000, PC=000002e4, Instr=a8791aa3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1875000, PC=000002e8, Instr=d4ee1923, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1885000, PC=000002ec, Instr=4e599523, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1895000, PC=000002f0, Instr=00076263, WriteData=00000000, DataAddr=xxxxxxxx, MemWrite=0
+Time=1905000, PC=000002f4, Instr=00bcc263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1915000, PC=000002f8, Instr=015f4263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1925000, PC=000002fc, Instr=008f0263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1935000, PC=00000300, Instr=7d298f23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1945000, PC=00000304, Instr=00def263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1955000, PC=00000308, Instr=00de1263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1965000, PC=0000030c, Instr=f4121623, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=1975000, PC=00000310, Instr=6e040a23, WriteData=00000000, DataAddr=xxxxxxxx, MemWrite=1
+Time=1985000, PC=00000314, Instr=0088e263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=1995000, PC=00000318, Instr=0143c263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2005000, PC=0000031c, Instr=00b58263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2015000, PC=00000320, Instr=713a9923, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=2025000, PC=00000324, Instr=003c0263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2035000, PC=00000328, Instr=016cf263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2045000, PC=0000032c, Instr=01d2c263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2055000, PC=00000330, Instr=01415263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2065000, PC=00000334, Instr=26308ea3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=2075000, PC=00000338, Instr=007a0263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2085000, PC=0000033c, Instr=a261ad23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=2095000, PC=00000340, Instr=01170263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2105000, PC=00000344, Instr=01e71263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2115000, PC=00000348, Instr=103b29a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=2125000, PC=0000034c, Instr=cd8903a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=2135000, PC=00000350, Instr=0192c263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2145000, PC=00000354, Instr=005c4263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2155000, PC=00000358, Instr=01338263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2165000, PC=0000035c, Instr=01887263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2175000, PC=00000360, Instr=005d7263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2185000, PC=00000364, Instr=00400cef, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2195000, PC=00000368, Instr=3ad61fa3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=2205000, PC=0000036c, Instr=00171263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2215000, PC=00000370, Instr=01158263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2225000, PC=00000374, Instr=001ae263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2235000, PC=00000378, Instr=777002a3, WriteData=xxxxxxxx, DataAddr=00000765, MemWrite=1
+Time=2245000, PC=0000037c, Instr=2aa41da3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=2255000, PC=00000380, Instr=454baca3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=2265000, PC=00000384, Instr=017b9263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2275000, PC=00000388, Instr=99120023, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=2285000, PC=0000038c, Instr=01cee263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2295000, PC=00000390, Instr=01840263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2305000, PC=00000394, Instr=b56200a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=2315000, PC=00000398, Instr=01b71263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2325000, PC=0000039c, Instr=28538c23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=2335000, PC=000003a0, Instr=008ef263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2345000, PC=000003a4, Instr=356c9aa3, WriteData=xxxxxxxx, DataAddr=000006bd, MemWrite=1
+Time=2355000, PC=000003a8, Instr=c1ff1a23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=2365000, PC=000003ac, Instr=00fa4263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2375000, PC=000003b0, Instr=0001e263, WriteData=00000000, DataAddr=xxxxxxxx, MemWrite=0
+Time=2385000, PC=000003b4, Instr=00709263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2395000, PC=000003b8, Instr=01868263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2405000, PC=000003bc, Instr=01bad263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2415000, PC=000003c0, Instr=00718263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2425000, PC=000003c4, Instr=0a6985a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=2435000, PC=000003c8, Instr=c7c81da3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=2445000, PC=000003cc, Instr=00395263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2455000, PC=000003d0, Instr=016c4263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2465000, PC=000003d4, Instr=0055d263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2475000, PC=000003d8, Instr=00905263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2485000, PC=000003dc, Instr=3d279223, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=2495000, PC=000003e0, Instr=01ae6263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2505000, PC=000003e4, Instr=005b0263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2515000, PC=000003e8, Instr=015ec263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2525000, PC=000003ec, Instr=00ccd263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2535000, PC=000003f0, Instr=012dc263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2545000, PC=000003f4, Instr=000a0263, WriteData=00000000, DataAddr=xxxxxxxx, MemWrite=0
+Time=2555000, PC=000003f8, Instr=018a5263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2565000, PC=000003fc, Instr=01dd5263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2575000, PC=00000400, Instr=017bd263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2585000, PC=00000404, Instr=08b19ea3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=2595000, PC=00000408, Instr=009ac263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2605000, PC=0000040c, Instr=018f5263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2615000, PC=00000410, Instr=5b4fa8a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=2625000, PC=00000414, Instr=e59c05a3, WriteData=00000368, DataAddr=xxxxxxxx, MemWrite=1
+Time=2635000, PC=00000418, Instr=38f00d23, WriteData=xxxxxxxx, DataAddr=0000039a, MemWrite=1
+Time=2645000, PC=0000041c, Instr=01228263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2655000, PC=00000420, Instr=e0099ba3, WriteData=00000000, DataAddr=xxxxxxxx, MemWrite=1
+Time=2665000, PC=00000424, Instr=006ec263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2675000, PC=00000428, Instr=01ad1263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2685000, PC=0000042c, Instr=783f04a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=2695000, PC=00000430, Instr=00d5f263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2705000, PC=00000434, Instr=a973a423, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=2715000, PC=00000438, Instr=00109263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2725000, PC=0000043c, Instr=d3f29aa3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=2735000, PC=00000440, Instr=015bd263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2745000, PC=00000444, Instr=208822a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=2755000, PC=00000448, Instr=01747263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2765000, PC=0000044c, Instr=01fae263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2775000, PC=00000450, Instr=01738263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2785000, PC=00000454, Instr=01ad7263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2795000, PC=00000458, Instr=01dbc263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2805000, PC=0000045c, Instr=00c3f263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2815000, PC=00000460, Instr=3dde8223, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=2825000, PC=00000464, Instr=005e5263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2835000, PC=00000468, Instr=83af2aa3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=2845000, PC=0000046c, Instr=01bbd263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2855000, PC=00000470, Instr=9fdd1e23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=2865000, PC=00000474, Instr=00c00263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2875000, PC=00000478, Instr=01d35263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2885000, PC=0000047c, Instr=00997263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2895000, PC=00000480, Instr=01769263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2905000, PC=00000484, Instr=7e5484a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=2915000, PC=00000488, Instr=010e9263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2925000, PC=0000048c, Instr=00cae263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2935000, PC=00000490, Instr=0008c263, WriteData=00000000, DataAddr=xxxxxxxx, MemWrite=0
+Time=2945000, PC=00000494, Instr=00ad7263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2955000, PC=00000498, Instr=8af30523, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=2965000, PC=0000049c, Instr=01af1263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2975000, PC=000004a0, Instr=013cf263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=2985000, PC=000004a4, Instr=25980723, WriteData=00000368, DataAddr=xxxxxxxx, MemWrite=1
+Time=2995000, PC=000004a8, Instr=00986263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3005000, PC=000004ac, Instr=0115c263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3015000, PC=000004b0, Instr=00d9f263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3025000, PC=000004b4, Instr=f5ef96a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3035000, PC=000004b8, Instr=0118c263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3045000, PC=000004bc, Instr=01565263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3055000, PC=000004c0, Instr=48d881a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3065000, PC=000004c4, Instr=01f09263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3075000, PC=000004c8, Instr=00025263, WriteData=00000000, DataAddr=xxxxxxxx, MemWrite=0
+Time=3085000, PC=000004cc, Instr=63a69fa3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3095000, PC=000004d0, Instr=ddcbaea3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3105000, PC=000004d4, Instr=019f9263, WriteData=00000368, DataAddr=xxxxxxxx, MemWrite=0
+Time=3115000, PC=000004d8, Instr=011ff263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3125000, PC=000004dc, Instr=00230263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3135000, PC=000004e0, Instr=4811ab23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3145000, PC=000004e4, Instr=0015d263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3155000, PC=000004e8, Instr=e5dc8e23, WriteData=xxxxxxxx, DataAddr=000001c4, MemWrite=1
+Time=3165000, PC=000004ec, Instr=00f9e263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3175000, PC=000004f0, Instr=00d6d263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3185000, PC=000004f4, Instr=f1320623, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3195000, PC=000004f8, Instr=008a9263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3205000, PC=000004fc, Instr=00a98263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3215000, PC=00000500, Instr=de939323, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3225000, PC=00000504, Instr=da259f23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3235000, PC=00000508, Instr=0002e263, WriteData=00000000, DataAddr=xxxxxxxx, MemWrite=0
+Time=3245000, PC=0000050c, Instr=00b34263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3255000, PC=00000510, Instr=36a10f23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3265000, PC=00000514, Instr=01508263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3275000, PC=00000518, Instr=85829a23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3285000, PC=0000051c, Instr=00b8c263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3295000, PC=00000520, Instr=1fb611a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3305000, PC=00000524, Instr=cc2a87a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3315000, PC=00000528, Instr=005a4263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3325000, PC=0000052c, Instr=0ee68b23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3335000, PC=00000530, Instr=00b69263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3345000, PC=00000534, Instr=002e6263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3355000, PC=00000538, Instr=c31627a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3365000, PC=0000053c, Instr=576292a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3375000, PC=00000540, Instr=30b2a623, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3385000, PC=00000544, Instr=00f7d263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3395000, PC=00000548, Instr=00929263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3405000, PC=0000054c, Instr=0005d263, WriteData=00000000, DataAddr=xxxxxxxx, MemWrite=0
+Time=3415000, PC=00000550, Instr=d4869ba3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3425000, PC=00000554, Instr=d80817a3, WriteData=00000000, DataAddr=xxxxxxxx, MemWrite=1
+Time=3435000, PC=00000558, Instr=01dc0263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3445000, PC=0000055c, Instr=001cc263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3455000, PC=00000560, Instr=0069e263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3465000, PC=00000564, Instr=0100d263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3475000, PC=00000568, Instr=4fb21ea3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3485000, PC=0000056c, Instr=dddb09a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3495000, PC=00000570, Instr=000b5263, WriteData=00000000, DataAddr=xxxxxxxx, MemWrite=0
+Time=3505000, PC=00000574, Instr=1a799223, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3515000, PC=00000578, Instr=bfda1e23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3525000, PC=0000057c, Instr=43d91023, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3535000, PC=00000580, Instr=e0f992a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3545000, PC=00000584, Instr=0e8c9523, WriteData=xxxxxxxx, DataAddr=00000452, MemWrite=1
+Time=3555000, PC=00000588, Instr=126580a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3565000, PC=0000058c, Instr=9de60e23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3575000, PC=00000590, Instr=56159da3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3585000, PC=00000594, Instr=00c1f263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3595000, PC=00000598, Instr=a1759323, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3605000, PC=0000059c, Instr=e0841b23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3615000, PC=000005a0, Instr=005f5263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3625000, PC=000005a4, Instr=a80c90a3, WriteData=00000000, DataAddr=fffffde9, MemWrite=1
+Time=3635000, PC=000005a8, Instr=006ad263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3645000, PC=000005ac, Instr=0ce99f23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3655000, PC=000005b0, Instr=05181823, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3665000, PC=000005b4, Instr=00c97263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3675000, PC=000005b8, Instr=00eb5263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3685000, PC=000005bc, Instr=01935263, WriteData=00000368, DataAddr=xxxxxxxx, MemWrite=0
+Time=3695000, PC=000005c0, Instr=f93418a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3705000, PC=000005c4, Instr=7d3283a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3715000, PC=000005c8, Instr=bea99aa3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3725000, PC=000005cc, Instr=017b7263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3735000, PC=000005d0, Instr=01ef8263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3745000, PC=000005d4, Instr=00b07263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3755000, PC=000005d8, Instr=f0d61a23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3765000, PC=000005dc, Instr=01ef0263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3775000, PC=000005e0, Instr=3e1304a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3785000, PC=000005e4, Instr=90778e23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3795000, PC=000005e8, Instr=1939aea3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3805000, PC=000005ec, Instr=ffe02a23, WriteData=xxxxxxxx, DataAddr=fffffff4, MemWrite=1
+Time=3815000, PC=000005f0, Instr=7a201023, WriteData=xxxxxxxx, DataAddr=000007a0, MemWrite=1
+Time=3825000, PC=000005f4, Instr=0ebc90a3, WriteData=xxxxxxxx, DataAddr=00000449, MemWrite=1
+Time=3835000, PC=000005f8, Instr=f50e16a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3845000, PC=000005fc, Instr=01867263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3855000, PC=00000600, Instr=00cc4263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3865000, PC=00000604, Instr=003b4263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3875000, PC=00000608, Instr=91d68f23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3885000, PC=0000060c, Instr=92ea98a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3895000, PC=00000610, Instr=de0892a3, WriteData=00000000, DataAddr=xxxxxxxx, MemWrite=1
+Time=3905000, PC=00000614, Instr=01d09263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3915000, PC=00000618, Instr=fb331d23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3925000, PC=0000061c, Instr=61b306a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3935000, PC=00000620, Instr=f3310823, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3945000, PC=00000624, Instr=0b5899a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3955000, PC=00000628, Instr=01a28263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3965000, PC=0000062c, Instr=a5e61223, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3975000, PC=00000630, Instr=c10205a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=3985000, PC=00000634, Instr=00b48263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=3995000, PC=00000638, Instr=01fe7263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4005000, PC=0000063c, Instr=01f31263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4015000, PC=00000640, Instr=e5891523, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4025000, PC=00000644, Instr=011f5263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4035000, PC=00000648, Instr=014e0263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4045000, PC=0000064c, Instr=01d40263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4055000, PC=00000650, Instr=a5542d23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4065000, PC=00000654, Instr=01067263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4075000, PC=00000658, Instr=00575263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4085000, PC=0000065c, Instr=000bd263, WriteData=00000000, DataAddr=xxxxxxxx, MemWrite=0
+Time=4095000, PC=00000660, Instr=523dab23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4105000, PC=00000664, Instr=009d8263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4115000, PC=00000668, Instr=a8db1423, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4125000, PC=0000066c, Instr=0153f263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4135000, PC=00000670, Instr=859227a3, WriteData=00000368, DataAddr=xxxxxxxx, MemWrite=1
+Time=4145000, PC=00000674, Instr=00151263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4155000, PC=00000678, Instr=00dc5263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4165000, PC=0000067c, Instr=b30e13a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4175000, PC=00000680, Instr=5f34af23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4185000, PC=00000684, Instr=01c30263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4195000, PC=00000688, Instr=a7b18f23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4205000, PC=0000068c, Instr=7e7d8123, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4215000, PC=00000690, Instr=0128d263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4225000, PC=00000694, Instr=bb1c2623, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4235000, PC=00000698, Instr=01a58263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4245000, PC=0000069c, Instr=011cf263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4255000, PC=000006a0, Instr=0173d263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4265000, PC=000006a4, Instr=00465263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4275000, PC=000006a8, Instr=00279263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4285000, PC=000006ac, Instr=abce88a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4295000, PC=000006b0, Instr=dc0324a3, WriteData=00000000, DataAddr=xxxxxxxx, MemWrite=1
+Time=4305000, PC=000006b4, Instr=0135d263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4315000, PC=000006b8, Instr=f8dbada3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4325000, PC=000006bc, Instr=01d69263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4335000, PC=000006c0, Instr=00619263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4345000, PC=000006c4, Instr=e19d90a3, WriteData=00000368, DataAddr=xxxxxxxx, MemWrite=1
+Time=4355000, PC=000006c8, Instr=00df4263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4365000, PC=000006cc, Instr=da3099a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4375000, PC=000006d0, Instr=00281263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4385000, PC=000006d4, Instr=01c8f263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4395000, PC=000006d8, Instr=00e31263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4405000, PC=000006dc, Instr=c8872c23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4415000, PC=000006e0, Instr=018a7263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4425000, PC=000006e4, Instr=00ee7263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4435000, PC=000006e8, Instr=e62796a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4445000, PC=000006ec, Instr=019d1263, WriteData=00000368, DataAddr=xxxxxxxx, MemWrite=0
+Time=4455000, PC=000006f0, Instr=120f95a3, WriteData=00000000, DataAddr=xxxxxxxx, MemWrite=1
+Time=4465000, PC=000006f4, Instr=00107263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4475000, PC=000006f8, Instr=0035e263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4485000, PC=000006fc, Instr=8ae3a623, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4495000, PC=00000700, Instr=010b9263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4505000, PC=00000704, Instr=75471c23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4515000, PC=00000708, Instr=0080f263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4525000, PC=0000070c, Instr=592d2c23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4535000, PC=00000710, Instr=2d9a8623, WriteData=00000368, DataAddr=xxxxxxxx, MemWrite=1
+Time=4545000, PC=00000714, Instr=010b8263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4555000, PC=00000718, Instr=26858223, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4565000, PC=0000071c, Instr=01ab5263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4575000, PC=00000720, Instr=00424263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4585000, PC=00000724, Instr=0014c263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4595000, PC=00000728, Instr=857918a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4605000, PC=0000072c, Instr=00e39263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4615000, PC=00000730, Instr=169180a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4625000, PC=00000734, Instr=018bf263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4635000, PC=00000738, Instr=01650263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4645000, PC=0000073c, Instr=7426a2a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4655000, PC=00000740, Instr=dd212ca3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4665000, PC=00000744, Instr=e8311b23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4675000, PC=00000748, Instr=009ed263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4685000, PC=0000074c, Instr=011d4263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4695000, PC=00000750, Instr=c79023a3, WriteData=00000368, DataAddr=fffffc67, MemWrite=1
+Time=4705000, PC=00000754, Instr=c5739c23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4715000, PC=00000758, Instr=001c0263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4725000, PC=0000075c, Instr=530a9d23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4735000, PC=00000760, Instr=4879af23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4745000, PC=00000764, Instr=01336263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4755000, PC=00000768, Instr=0096f263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4765000, PC=0000076c, Instr=000f5263, WriteData=00000000, DataAddr=xxxxxxxx, MemWrite=0
+Time=4775000, PC=00000770, Instr=00ef8263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4785000, PC=00000774, Instr=01c2e263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4795000, PC=00000778, Instr=2ee79523, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4805000, PC=0000077c, Instr=c08c05a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4815000, PC=00000780, Instr=cc9513a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4825000, PC=00000784, Instr=b0fa9423, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4835000, PC=00000788, Instr=00804263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4845000, PC=0000078c, Instr=01b40263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4855000, PC=00000790, Instr=739d0423, WriteData=00000368, DataAddr=xxxxxxxx, MemWrite=1
+Time=4865000, PC=00000794, Instr=012b1263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4875000, PC=00000798, Instr=015ce263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4885000, PC=0000079c, Instr=fa081323, WriteData=00000000, DataAddr=xxxxxxxx, MemWrite=1
+Time=4895000, PC=000007a0, Instr=018d5263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4905000, PC=000007a4, Instr=10129323, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4915000, PC=000007a8, Instr=660f00a3, WriteData=00000000, DataAddr=xxxxxxxx, MemWrite=1
+Time=4925000, PC=000007ac, Instr=b8671423, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4935000, PC=000007b0, Instr=01d80263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4945000, PC=000007b4, Instr=01410263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4955000, PC=000007b8, Instr=8a460a23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=4965000, PC=000007bc, Instr=00a44263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4975000, PC=000007c0, Instr=01f3d263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4985000, PC=000007c4, Instr=006f9263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=4995000, PC=000007c8, Instr=00896263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=5005000, PC=000007cc, Instr=16e699a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=5015000, PC=000007d0, Instr=013a7263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=5025000, PC=000007d4, Instr=01b08263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=5035000, PC=000007d8, Instr=00211263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=5045000, PC=000007dc, Instr=01f7e263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=5055000, PC=000007e0, Instr=00f47263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=5065000, PC=000007e4, Instr=00728263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=5075000, PC=000007e8, Instr=e844ac23, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=5085000, PC=000007ec, Instr=0057d263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=5095000, PC=000007f0, Instr=00d64263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=5105000, PC=000007f4, Instr=014a7263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=5115000, PC=000007f8, Instr=b95316a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=5125000, PC=000007fc, Instr=017c5263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=5135000, PC=00000800, Instr=631105a3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=5145000, PC=00000804, Instr=018c5263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=5155000, PC=00000808, Instr=69b79623, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=5165000, PC=0000080c, Instr=e4f21623, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=5175000, PC=00000810, Instr=14cf0fa3, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=5185000, PC=00000814, Instr=01e27263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=5195000, PC=00000818, Instr=1a339923, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=1
+Time=5205000, PC=0000081c, Instr=00875263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+Time=5215000, PC=00000820, Instr=015f6263, WriteData=xxxxxxxx, DataAddr=xxxxxxxx, MemWrite=0
+=== Functional Coverage Report ===
+R-Type Functional Coverage: 0.000000%
+I-Type Functional Coverage: 0.000000%
+S-Type Functional Coverage: 100.000000%
+B-Type Functional Coverage: 100.000000%
+U-Type Functional Coverage: 0.000000%
+J-Type Functional Coverage: 100.000000%
+==================================
+Simulation complete via $finish(1) at time 5220 NS + 0
+./testbench.sv:57     $finish;
+xcelium> exit
+xmsim: *N,COVCGN: Coverage configuration file command "set_covergroup -new_instance_reporting" can be specified to improve the scoping and naming of covergroup instances. It may be noted that subsequent merging of a coverage database saved with this command and a coverage database saved without this command is not allowed.
+xmsim: *W,CGDEFN: Default name "testbench.coverage_inst.r_type_cg" will be generated for covergroup instance "r_type_cg" as the name of the covergroup instance is not specified explicitly: ./riscv_coverage.sv, 7.
+xmsim: *W,CGDEFN: Default name "testbench.coverage_inst.i_type_cg" will be generated for covergroup instance "i_type_cg" as the name of the covergroup instance is not specified explicitly: ./riscv_coverage.sv, 36.
+xmsim: *W,CGDEFN: Default name "testbench.coverage_inst.s_type_cg" will be generated for covergroup instance "s_type_cg" as the name of the covergroup instance is not specified explicitly: ./riscv_coverage.sv, 79.
+xmsim: *W,CGDEFN: Default name "testbench.coverage_inst.b_type_cg" will be generated for covergroup instance "b_type_cg" as the name of the covergroup instance is not specified explicitly: ./riscv_coverage.sv, 100.
+xmsim: *W,CGDEFN: Default name "testbench.coverage_inst.u_type_cg" will be generated for covergroup instance "u_type_cg" as the name of the covergroup instance is not specified explicitly: ./riscv_coverage.sv, 124.
+xmsim: *W,CGDEFN: Default name "testbench.coverage_inst.j_type_cg" will be generated for covergroup instance "j_type_cg" as the name of the covergroup instance is not specified explicitly: ./riscv_coverage.sv, 137.
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  testbench(testbench)
+  scope    :  scope
+  testname :  test
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_60ca1487_04ddb0a6.ucm (reused)
+  data               :  ./cov_work/scope/test/icc_60ca1487_04ddb0a6.ucd
+TOOL:	xrun(64)	20.09-s012: Exiting on Sep 10, 2025 at 10:17:37 IST  (total: 00:00:02)

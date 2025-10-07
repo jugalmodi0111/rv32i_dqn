@@ -1,0 +1,16 @@
+12:30:37:0329 [com.cadence.mdv.imc.Main] [main] INFO  - Binding debug tools http on port: 44509
+12:31:04:0906 [com.cadence.mdv.bl.impl.core.blNative.MDVEntitySimpleFallbackHandler] [pool-7-thread-8] ERROR - Slim entity had to fallback because someone asked about CROSS_DIMENSIONS
+12:31:04:0911 [com.cadence.mdv.bl.impl.core.blNative.MDVEntitySimpleFallbackHandler] [pool-7-thread-8] ERROR - Slim entity had to fallback because someone asked about CROSS_DIMENSIONS
+12:31:04:0919 [com.cadence.mdv.bl.impl.core.blNative.MDVEntitySimpleFallbackHandler] [pool-7-thread-8] ERROR - Slim entity had to fallback because someone asked about CROSS_DIMENSIONS
+12:59:28:0702 [com.cadence.mdv.imc.Main] [main] INFO  - Binding debug tools http on port: 41605
+13:09:13:0294 [com.cadence.mdv.bl.impl.core.blNative.MDVEntitySimpleFallbackHandler] [pool-7-thread-7] ERROR - Slim entity had to fallback because someone asked about CROSS_DIMENSIONS
+13:09:13:0297 [com.cadence.mdv.bl.impl.core.blNative.MDVEntitySimpleFallbackHandler] [pool-7-thread-7] ERROR - Slim entity had to fallback because someone asked about CROSS_DIMENSIONS
+13:09:13:0301 [com.cadence.mdv.bl.impl.core.blNative.MDVEntitySimpleFallbackHandler] [pool-7-thread-7] ERROR - Slim entity had to fallback because someone asked about CROSS_DIMENSIONS
+13:09:17:0564 [com.cadence.mdv.bl.impl.core.blNative.MDVEntitySimpleFallbackHandler] [pool-7-thread-5] ERROR - Slim entity had to fallback because someone asked about IS_CHECKER
+13:09:17:0579 [com.cadence.mdv.bl.impl.core.blNative.MDVEntitySimpleFallbackHandler] [AWT-EventQueue-0] ERROR - Slim entity had to fallback because someone asked about IS_ACTIVE
+13:09:17:0579 [com.cadence.mdv.bl.impl.core.blNative.MDVEntitySimpleFallbackHandler] [AWT-EventQueue-0] ERROR - Slim entity had to fallback because someone asked about IS_ACTIVE
+13:09:17:0580 [com.cadence.mdv.bl.impl.core.blNative.MDVEntitySimpleFallbackHandler] [AWT-EventQueue-0] ERROR - Slim entity had to fallback because someone asked about IS_ACTIVE
+13:09:17:0580 [com.cadence.mdv.bl.impl.core.blNative.MDVEntitySimpleFallbackHandler] [AWT-EventQueue-0] ERROR - Slim entity had to fallback because someone asked about IS_ACTIVE
+13:09:17:0581 [com.cadence.mdv.bl.impl.core.blNative.MDVEntitySimpleFallbackHandler] [AWT-EventQueue-0] ERROR - Slim entity had to fallback because someone asked about IS_ACTIVE
+13:09:17:0581 [com.cadence.mdv.bl.impl.core.blNative.MDVEntitySimpleFallbackHandler] [AWT-EventQueue-0] ERROR - Slim entity had to fallback because someone asked about IS_ACTIVE
+10:17:50:0252 [com.cadence.mdv.imc.Main] [main] INFO  - Binding debug tools http on port: 40859
